@@ -45,46 +45,87 @@ mkdir my-django-project
 cd my-django-project
 ```
 
-* **Create Virtual Environement**
-```
-python -m venv .venv
-```
+* **Create Virtual Environment**
+  * **Windows**
+    ```powershell
+    python -m venv .venv
+    ```
+  * **Linux**
+    ```bash
+    python3 -m venv .venv
+    ```
 
 * **Activate Environment**
-```
-.\.venv\Scripts\Activate.ps1
-```
+  * **Windows**
+    ```powershell
+    .\.venv\Scripts\Activate.ps1
+    ```
+  * **Linux**
+    ```bash
+    source .venv/bin/activate
+    ```
 
 * **Upgrade pip**
-```
-python -m pip install --upgrade pip
-```
+  * **Windows**
+    ```powershell
+    python -m pip install --upgrade pip
+    ```
+  * **Linux**
+    ```bash
+    python3 -m pip install --upgrade pip
+    ```
 
 * **Install Django**
-```
-python -m pip install django
-```
+  * **Windows**
+    ```powershell
+    python -m pip install django
+    ```
+  * **Linux**
+    ```bash
+    python3 -m pip install django
+    ```
 
 * **Check Django Version**
-```
-python -m django --version
-```
+  * **Windows**
+    ```powershell
+    python -m django --version
+    ```
+  * **Linux**
+    ```bash
+    python3 -m django --version
+    ```
 
-- **Update Requirements.txt**
-```
-pip freeze > requirements.txt
-```
+* **Update Requirements.txt**
+  * **Windows**
+    ```powershell
+    pip freeze > requirements.txt
+    ```
+  * **Linux**
+    ```bash
+    python3 -m pip freeze > requirements.txt
+    ```
+
 ### Setup
 
 * **Create Config**
-```
-python -m django startproject config . 
-```
+  * **Windows**
+    ```powershell
+    python -m django startproject config .
+    ```
+  * **Linux**
+    ```bash
+    python3 -m django startproject config .
+    ```
 
 * **Create app**
-```
-python manage.py startapp app-name
-```
+  * **Windows**
+    ```powershell
+    python manage.py startapp app-name
+    ```
+  * **Linux**
+    ```bash
+    python3 manage.py startapp app-name
+    ```
 
 ## Cheatsheet
 
