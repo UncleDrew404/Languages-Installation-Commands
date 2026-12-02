@@ -181,7 +181,9 @@ cd my-django-project
 | `python -m pip install djangorestframework` | Main package for building REST APIs in Django |
 | `python -m pip install djangorestframework-gis` | Adds GIS/geographic support to Django REST Framework |
 | `python -m pip install pandas` | Mainly used for working with structured data such as CSV/Excel files, tables, filtering, grouping, and data analysis. |
-| `python -m pip install django-cors-headers` | is used to allow your Django backend to accept requests from a frontend running on a different origin.
+| `python -m pip install django-cors-headers` | is used to allow your Django backend to accept requests from a frontend running on a different origin. |
+| `python -m pip install python-dotenv` | Loads environment variables from a `.env` file into `os.environ` (used with `os.getenv()`). |
+| `python -m pip install django-environ` | Django-focused package for loading `.env` variables with built-in type casting and URL parsing (e.g., database URLs). |
 
 ---
 
