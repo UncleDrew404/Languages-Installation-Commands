@@ -92,7 +92,7 @@ python manage.py startapp app-name
 
 #### Project & App 
 | Command | Description |
-|:---| :---| 
+|:---| :---| https://www.creative-tim.com/twcomponents/cheatsheet
 | `django-admin startproject config .` | Create a config in project |
 | `python manage.py startapp appname` | Creates a new Django app inside the project. | 
 | `python manage.py runserver` | Starts Django's local development server. | 
